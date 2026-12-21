@@ -4,6 +4,7 @@ pipeline {
 
     environment {
         APP_NAME = 'multibranch-demo'
+        DOCKER_USER = credentials('dockerhub-creds')
         IMAGE = "${DOCKER_USER}/${APP_NAME}"
         TAG = "${BUILD_NUMBER}"
     }
