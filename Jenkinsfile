@@ -4,7 +4,7 @@ pipeline {
 
     environment {
         APP_NAME = 'multibranch-demo'
-        IMAGE = 'haroonf8/multibranch-demo''
+        IMAGE = 'haroonf8/multibranch-demo'
         TAG = "${BUILD_NUMBER}"
     }
 
