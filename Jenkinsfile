@@ -4,8 +4,7 @@ pipeline {
 
     environment {
         APP_NAME = 'multibranch-demo'
-        DOCKER_USER = credentials('dockerhub-creds')
-        IMAGE = "${DOCKER_USER}/${APP_NAME}"
+        IMAGE = 'haroonf8/multibranch-demo'
         TAG = "${BUILD_NUMBER}"
     }
 
