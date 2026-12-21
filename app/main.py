@@ -6,7 +6,7 @@ app = Flask(__name__)
 @app.route("/")
 def home():
     return jsonify({
-        "application": "Jenkins Multibranch POC2",
+        "application": "Jenkins Multibranch POC3",
         "environment": os.getenv("ENVIRONMENT", "development"),
         "version": "2.0"
     })
