@@ -8,7 +8,7 @@ def home():
     return jsonify({
         "application": "Jenkins Multibranch POC",
         "environment": os.getenv("ENVIRONMENT", "development"),
-        "version": "1.0"
+        "version": "2.0"
     })
 
 @app.route("/health")
